@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="38" viewBox="0 0 135 38" fill="none" role="img" aria-label="Codeforces">
+  <rect x="0.5" y="0.5" width="134" height="37" rx="4.5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(14, 12)" fill="#0F172A" shape-rendering="crispEdges"><rect x="6" y="0" width="4" height="14"/><rect x="0" y="4" width="4" height="10"/><rect x="12" y="6" width="4" height="8"/></g>
+  <text x="40" y="24" font-family="&apos;Inter&apos;, -apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Codeforces</text>
+</svg>

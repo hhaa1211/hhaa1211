@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="38" viewBox="0 0 121 38" fill="none" role="img" aria-label="Facebook">
+  <rect x="0.5" y="0.5" width="120" height="37" rx="4.5" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(14, 12)" fill="#0F172A" shape-rendering="crispEdges"><rect x="4" y="0" width="6" height="6"/><rect x="2" y="8" width="10" height="2"/><rect x="0" y="10" width="14" height="4"/></g>
+  <text x="38" y="24" font-family="&apos;Inter&apos;, -apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, system-ui, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Facebook</text>
+</svg>
